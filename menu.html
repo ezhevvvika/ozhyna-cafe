@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню | Кав'ярня "Ожина"</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Сайт розроблено студенткою Вікторією Ляшук, група ФТБ4-9 -->
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>Кав'ярня "Ожина"</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="menu.html" class="active">Меню</a></li>
+                    <li><a href="about.html">Про нас</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="menu-section">
+            <div class="container">
+                <h1>Наше меню</h1>
+                <p>Оберіть кількість порцій для кожної позиції та натисніть "Розрахувати"</p>
+                <div id="menu-items" class="menu-grid"></div>
+                <div class="calculator-panel">
+                    <button id="calculate-btn" class="btn">Розрахувати загальну суму</button>
+                    <button id="reset-btn" class="btn-outline">Скинути кількості</button>
+                    <div class="total-box">
+                        <span>Загальна сума:</span>
+                        <span id="total-amount">0.00</span> грн
+                    </div>
+                </div>
+                <div class="author-info">
+                    <p>Розроблено: Вікторія Ляшук, група ФТБ 4-9</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Кав'ярня "Ожина". Всі права захищено.</p>
+            <p>Виконавець: Вікторія Ляшук, група ФТБ 4-9</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
